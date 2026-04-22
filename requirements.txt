@@ -1,0 +1,4 @@
+torch
+transformers
+praw
+python-dotenv
